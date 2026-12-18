@@ -1,13 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "date": "19 Desember 2026",
-  "apk": "https://raw.githubusercontent.com/adestriwahyudi-gif/ensiklopedia-ml/main/apk/EnsiklopediaML-v1.2.apk",
+  "apk": "https://raw.githubusercontent.com/adestriwahyudi-gif/ensiklopedia-ml/main/apk/EnsiklopediaML-v1.3.apk",
   "size": 15337140,
-  "sha256": "de30ae55e4bf3132155ac92a5126fd13c8e073e15934b1643d565fc279a56914",
+  "sha256": "cd9a3e701f5de06cde7ecfaaf51048c7ca04e49badd22b56288f8b42ee7d7e62",
   "notes": [
-    "Fitur update di dalam aplikasi sudah aktif.",
-    "Logo baru: Miya, Alucard, Layla dan 5 item.",
-    "Tampilan 3D di profil hero, plus model 3D online untuk 95 hero."
+    "Putar 3D sekarang berlaku untuk semua skin: pilih skin di bawah kartu 3D di profil hero.",
+    "Tab Skin punya tombol \"Putar 3D\" di setiap skin yang ada gambarnya."
   ]
 }
